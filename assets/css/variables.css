@@ -1,0 +1,46 @@
+:root {
+    /* Color Palette - Water & Nature Theme */
+    --primary-color: #0077b6;
+    /* Ocean Blue */
+    --primary-dark: #023e8a;
+    /* Deep Blue */
+    --primary-light: #48cae4;
+    /* Light Cyan */
+    --accent-color: #00b4d8;
+    /* Bright Blue */
+
+    --success-color: #2a9d8f;
+    /* Nature Green */
+    --warning-color: #e9c46a;
+    /* Sandy Yellow */
+    --danger-color: #e76f51;
+    /* Coral Red */
+
+    --bg-body: #f0f8ff;
+    /* Alice Blue */
+    --bg-card: #ffffff;
+    --text-main: #2b2d42;
+    --text-muted: #8d99ae;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #0077b6 0%, #00b4d8 100%);
+    --gradient-glass: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.6));
+
+    /* Shadows */
+    --shadow-sm: 0 2px 4px rgba(0, 119, 182, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 119, 182, 0.15);
+    --shadow-lg: 0 10px 15px rgba(0, 119, 182, 0.2);
+
+    /* Typography */
+    --font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+    --border-radius: 12px;
+    --transition: all 0.3s ease;
+}
+
+[data-theme="dark"] {
+    --bg-body: #1a1a2e;
+    --bg-card: #16213e;
+    --text-main: #e2e2e2;
+    --text-muted: #a0a0a0;
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
