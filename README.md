@@ -101,14 +101,6 @@ L'application est entièrement **Responsive**. Elle est optimisée pour une util
 ├── invoices.php        # Gestion des factures
 ├── readings.php        # Saisie des relevés
 └── tools.php           # Rapports & Outils avancés
-```
-
----
-
-## 👤 Auteur
-
-**Badr Kaanoune**  
-*Développeur Full Stack & Créateur de la Solution*
 
 ---
 
